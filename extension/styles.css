@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  width: 320px;
+  background: #0a0a0a;
+  color: white;
+}
+
+.container {
+  padding: 16px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 600;
+
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  background: #111;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #222;
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.15);
+
+  animation: fadeIn 0.4s ease;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  width: 40px;
+  height: 20px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background: #333;
+  border-radius: 20px;
+  width: 100%;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  box-shadow: 0 0 8px #06b6d4;
+}
+
+input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* Dropdown */
+select {
+  background: #0a0a0a;
+  color: white;
+  border: 1px solid #333;
+  padding: 4px 6px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Status */
+.status {
+  margin-top: 10px;
+  font-size: 12px;
+  text-align: center;
+  color: #888;
+  transition: 0.3s;
+}
+
+/* Active status */
+.status.active {
+  color: #22c55e;
+  text-shadow: 0 0 6px #22c55e;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 10px;
+  color: #555;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

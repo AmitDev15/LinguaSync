@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <title>LinguaSync</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Logo -->
+      <h1 class="logo">LinguaSync</h1>
+
+      <!-- Card -->
+      <div class="card">
+        <!-- Toggle -->
+        <div class="row">
+          <span>Translation</span>
+          <label class="switch">
+            <input type="checkbox" id="toggle" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Language Selector -->
+        <div class="row">
+          <span>Language</span>
+          <select id="language">
+            <option value="hi">Hindi</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+          </select>
+        </div>
+
+        <!-- Status -->
+        <div class="status" id="status">Stopped</div>
+      </div>
+
+      <!-- Footer -->
+      <p class="footer">Sync language with your world</p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
